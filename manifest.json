@@ -1,0 +1,18 @@
+{
+  "name": "2027 Personal Planner",
+  "short_name": "2027",
+  "description": "Offline-first personal planner for 2027 with private GitHub Gist cloud sync.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#5b0a3c",
+  "theme_color": "#5b0a3c",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
